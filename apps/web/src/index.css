@@ -1,0 +1,24 @@
+@import '@fontsource/prompt/400.css';
+@import '@fontsource/prompt/600.css';
+@import 'tailwindcss';
+
+@theme inline {
+  --color-background: #00090e;
+  --color-surface: #171d1f;
+  --color-primary: #81fe88;
+  --color-on-primary: #132e35;
+  --color-field: #888888;
+  --color-foreground: #e1e1e1;
+  --color-muted: #888888;
+
+  --font-sans: 'Prompt', system-ui, sans-serif;
+
+  --text-body: 0.9375rem;
+}
+
+@layer base {
+  body {
+    @apply bg-background font-sans text-foreground antialiased;
+    color-scheme: dark;
+  }
+}
