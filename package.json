@@ -1,0 +1,21 @@
+{
+  "name": "code-connect",
+  "version": "0.0.0",
+  "private": true,
+  "packageManager": "pnpm@12.30.1",
+  "scripts": {
+    "react": "pnpm --filter react-app",
+    "next": "pnpm --filter next-app",
+    "dev": "pnpm -r --parallel run dev",
+    "dev:react": "pnpm --filter react-app run dev",
+    "dev:next": "pnpm --filter next-app run dev",
+    "build": "pnpm -r run build",
+    "build:react": "pnpm --filter react-app run build",
+    "build:next": "pnpm --filter next-app run build",
+    "lint": "pnpm -r run lint",
+    "lint:react": "pnpm --filter react-app run lint",
+    "lint:next": "pnpm --filter next-app run lint",
+    "preview:react": "pnpm --filter react-app run preview",
+    "start:next": "pnpm --filter next-app run start"
+  }
+}
