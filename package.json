@@ -4,18 +4,20 @@
   "private": true,
   "packageManager": "pnpm@12.30.1",
   "scripts": {
-    "react": "pnpm --filter react-app",
-    "next": "pnpm --filter next-app",
+    "web": "pnpm --filter web",
+    "api": "pnpm --filter api",
     "dev": "pnpm -r --parallel run dev",
-    "dev:react": "pnpm --filter react-app run dev",
-    "dev:next": "pnpm --filter next-app run dev",
+    "dev:web": "pnpm --filter web run dev",
+    "dev:api": "pnpm --filter api run dev",
     "build": "pnpm -r run build",
-    "build:react": "pnpm --filter react-app run build",
-    "build:next": "pnpm --filter next-app run build",
+    "build:web": "pnpm --filter web run build",
+    "build:api": "pnpm --filter api run build",
     "lint": "pnpm -r run lint",
-    "lint:react": "pnpm --filter react-app run lint",
-    "lint:next": "pnpm --filter next-app run lint",
-    "preview:react": "pnpm --filter react-app run preview",
-    "start:next": "pnpm --filter next-app run start"
+    "lint:web": "pnpm --filter web run lint",
+    "lint:api": "pnpm --filter api run lint",
+    "test": "pnpm -r run test",
+    "test:web": "pnpm --filter web run test",
+    "preview:web": "pnpm --filter web run preview",
+    "start:api": "pnpm --filter api run start"
   }
 }
